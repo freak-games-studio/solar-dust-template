@@ -26,6 +26,5 @@
   },
   "include": [
     "src",
-    "src/engine.d.ts"
   ]
 }

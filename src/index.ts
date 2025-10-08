@@ -1,8 +1,6 @@
-import { el } from '@zero-dependency/dom'
-import { version } from './version'
-import './engine'
-import '@/style.scss'
+const config: EngineConfig = {
+  fixedUpdate: 1000
+}
 
-const app = document.querySelector<HTMLDivElement>('#app')!
-const title = el('h1', { className: 'title' }, 'solar-dust-template')
-app.append(title, version)
+const engine = new Engine(config)
+engine.start();
