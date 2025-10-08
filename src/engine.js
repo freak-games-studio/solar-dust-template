@@ -1,6 +1,6 @@
-// условный файл на сервер, подключается в index.html
+/// <reference types="./engine.d.ts" />
 
-class Engine {
+export class Engine {
   constructor(config) {
     this.config = config
   }
@@ -9,5 +9,3 @@ class Engine {
     console.log('Engine running...', this.config.fixedUpdate)
   }
 }
-
-window.Engine = Engine

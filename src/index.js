@@ -1,2 +1,4 @@
-const engine = new Engine({ fixedUpdate: 1000 })
+import { Engine } from './engine'
+
+const engine = new Engine({ fixedUpdate: 100 })
 engine.start();
